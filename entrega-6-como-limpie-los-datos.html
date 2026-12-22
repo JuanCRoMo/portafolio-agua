@@ -10,6 +10,10 @@
 <meta property="og:type" content="article">
 <meta property="og:title" content="Cómo limpié los datos de 1.103 municipios · El punto ciego del agua rural">
 <meta property="og:description" content="Antes de cualquier gráfica hubo que unir dos bases oficiales, convertir textos en vacíos y comprobar cada conteo contra el informe original.">
+<meta property="og:url" content="https://juancromo.github.io/portafolio-agua/entrega-6-como-limpie-los-datos.html">
+<meta property="og:image" content="https://juancromo.github.io/portafolio-agua/figuras/pueblo-y-campo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://juancromo.github.io/portafolio-agua/entrega-6-como-limpie-los-datos.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -32,10 +36,25 @@
 <p><strong>Verificar.</strong> Recalculé los 12 conteos de municipios por nivel de riesgo, urbano y rural, y coincidieron con las tablas 18 y 19 del informe del Ministerio. Además, la tabla que reconstruí en mi cuaderno a partir de los Excel originales coincidió con una versión hecha de forma independiente.</p>
 <p><strong>Anotar lo que no cuadra.</strong> La limpieza también dejó hallazgos. Palmira tiene un IRCA urbano negativo (−0,000291), algo imposible en una escala de 0 a 100; lo dejé tal como viene y lo anoté. Y el informe del Ministerio reporta que el 28,6 % de la población rural vive en municipios sin dato de calidad, mientras que con la población del DANE el cálculo da 40,6 %. El informe no explica qué base de población usó.</p>
 <p>El resultado es una tabla de 1.103 filas y 15 columnas, documentada línea por línea, sobre la que se construyeron todas las figuras. Es la parte menos visible de un análisis de datos, y de ella depende que las conclusiones se puedan revisar.</p>
+<div class="share ui" data-url="https://juancromo.github.io/portafolio-agua/entrega-6-como-limpie-los-datos.html" data-title="Cómo limpié los datos de 1.103 municipios · El punto ciego del agua rural"><span>Compartir este texto</span><button type="button" class="sh nat" hidden>Compartir…</button><a class="sh" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2Fentrega-6-como-limpie-los-datos.html" target="_blank" rel="noopener">LinkedIn</a><a class="sh" href="https://wa.me/?text=C%C3%B3mo%20limpi%C3%A9%20los%20datos%20de%201.103%20municipios%20%C2%B7%20El%20punto%20ciego%20del%20agua%20rural%20https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2Fentrega-6-como-limpie-los-datos.html" target="_blank" rel="noopener">WhatsApp</a><a class="sh" href="https://twitter.com/intent/tweet?text=C%C3%B3mo%20limpi%C3%A9%20los%20datos%20de%201.103%20municipios%20%C2%B7%20El%20punto%20ciego%20del%20agua%20rural&amp;url=https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2Fentrega-6-como-limpie-los-datos.html" target="_blank" rel="noopener">X</a><button type="button" class="sh cop">Copiar enlace</button></div>
 <section class="fuentes"><h2>Fuentes</h2><p>Ministerio de Vivienda, Anexos del Informe Nacional de Monitoreo SGP-APSB, vigencia 2025; DANE, proyecciones de población municipal por área 2018-2042 (actualizadas el 30 de julio de 2025).</p>
 <p class="meta">Esta entrega amplía un punto del artículo principal, <a href="articulo.html">El punto ciego del agua rural en Colombia</a>.</p></section>
 <nav class="pager"><a href="entrega-5-211-municipios-que-no-cuadran.html">← 5. 211 municipios que no cuadran</a><a href="entrega-7-agua-y-muertes-por-diarrea.html">7. Agua y muertes por diarrea →</a></nav>
 </article></main>
 <footer class="band"><div class="wrap"><p>El punto ciego del agua rural · Juan Camilo Rodriguez Moreno, estudiante de Ingeniería Biológica de la Universidad Nacional de Colombia, sede Medellín. Diciembre de 2026.</p><p>Cálculos propios con datos abiertos del Ministerio de Vivienda, el DANE y el INS. Código y datos: <a href="https://github.com/JuanCRoMo/portafolio-agua">github.com/JuanCRoMo/portafolio-agua</a>. Textos bajo licencia CC BY 4.0: se pueden reproducir citando la fuente.</p></div></footer>
+<script>
+{
+  for (const b of document.querySelectorAll('.share')) {
+    const url = b.dataset.url, title = b.dataset.title;
+    const nat = b.querySelector('.nat'), cop = b.querySelector('.cop');
+    if (navigator.share) { nat.hidden = false; nat.addEventListener('click', () => navigator.share({title, url}).catch(() => {})); }
+    cop.addEventListener('click', () => {
+      const ok = () => { cop.textContent = 'Enlace copiado'; setTimeout(() => cop.textContent = 'Copiar enlace', 2000); };
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(ok, () => prompt('Copia el enlace:', url));
+      else prompt('Copia el enlace:', url);
+    });
+  }
+}
+</script>
 </body>
 </html>

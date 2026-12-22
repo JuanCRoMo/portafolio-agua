@@ -10,6 +10,10 @@
 <meta property="og:type" content="article">
 <meta property="og:title" content="Agua y muertes por diarrea · El punto ciego del agua rural">
 <meta property="og:description" content="Más de la mitad de las muertes por diarrea en menores de cinco años entre 2022 y 2024 ocurrió en municipios con poca cobertura rural de acueducto, pero el resultado depende de la fuente.">
+<meta property="og:url" content="https://juancromo.github.io/portafolio-agua/entrega-7-agua-y-muertes-por-diarrea.html">
+<meta property="og:image" content="https://juancromo.github.io/portafolio-agua/figuras/acueducto-y-muertes.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://juancromo.github.io/portafolio-agua/entrega-7-agua-y-muertes-por-diarrea.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -67,10 +71,25 @@
 <p><strong>Es un análisis ecológico.</strong> Compara municipios, no personas, y no prueba que el agua causara esas muertes. En la mortalidad por diarrea también influyen la desnutrición, el saneamiento, la distancia a un centro de salud y la pobreza. Además, los años no coinciden: las muertes son de 2022 a 2024 y la cobertura, de 2018 o 2025. El INS ya había señalado que el 59,4 % de las víctimas de 2018 a 2021 eran indígenas, un dato que apunta a factores que van más allá del acueducto.</p>
 <p>Lo que sí está bien establecido es el efecto de tratar el agua. Un metaanálisis publicado en <em>The Lancet</em> en 2022 encontró que la filtración en casa reduce la diarrea infantil en 50 % y la cloración en 34 %, frente a fuentes no mejoradas y sin tratamiento (<a href="https://doi.org/10.1016/S0140-6736(22)00937-0">Wolf et al., 2022</a>).</p>
 <p>Los datos municipales no alcanzan para afirmar una causa, pero sí para señalar dónde mirar primero: los municipios con menos acueducto rural y más muertes, empezando por La Guajira y Chocó.</p>
+<div class="share ui" data-url="https://juancromo.github.io/portafolio-agua/entrega-7-agua-y-muertes-por-diarrea.html" data-title="Agua y muertes por diarrea · El punto ciego del agua rural"><span>Compartir este texto</span><button type="button" class="sh nat" hidden>Compartir…</button><a class="sh" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2Fentrega-7-agua-y-muertes-por-diarrea.html" target="_blank" rel="noopener">LinkedIn</a><a class="sh" href="https://wa.me/?text=Agua%20y%20muertes%20por%20diarrea%20%C2%B7%20El%20punto%20ciego%20del%20agua%20rural%20https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2Fentrega-7-agua-y-muertes-por-diarrea.html" target="_blank" rel="noopener">WhatsApp</a><a class="sh" href="https://twitter.com/intent/tweet?text=Agua%20y%20muertes%20por%20diarrea%20%C2%B7%20El%20punto%20ciego%20del%20agua%20rural&amp;url=https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2Fentrega-7-agua-y-muertes-por-diarrea.html" target="_blank" rel="noopener">X</a><button type="button" class="sh cop">Copiar enlace</button></div>
 <section class="fuentes"><h2>Fuentes</h2><p>INS, Sivigila, evento 590, 2022-2024 (datos.gov.co, recurso wns8-p38i); Ministerio de Vivienda, Anexo 9 del monitoreo SGP-APSB 2025; INS, Reporte Epidemiológico Nacional, vol. 6, n.º 4 (2024); Wolf et al., The Lancet, 2022. Cálculos propios.</p>
 <p class="meta">Esta entrega amplía un punto del artículo principal, <a href="articulo.html">El punto ciego del agua rural en Colombia</a>.</p></section>
 <nav class="pager"><a href="entrega-6-como-limpie-los-datos.html">← 6. Cómo limpié los datos de 1.103 municipios</a><a href="index.html">Volver a la serie →</a></nav>
 </article></main>
 <footer class="band"><div class="wrap"><p>El punto ciego del agua rural · Juan Camilo Rodriguez Moreno, estudiante de Ingeniería Biológica de la Universidad Nacional de Colombia, sede Medellín. Diciembre de 2026.</p><p>Cálculos propios con datos abiertos del Ministerio de Vivienda, el DANE y el INS. Código y datos: <a href="https://github.com/JuanCRoMo/portafolio-agua">github.com/JuanCRoMo/portafolio-agua</a>. Textos bajo licencia CC BY 4.0: se pueden reproducir citando la fuente.</p></div></footer>
+<script>
+{
+  for (const b of document.querySelectorAll('.share')) {
+    const url = b.dataset.url, title = b.dataset.title;
+    const nat = b.querySelector('.nat'), cop = b.querySelector('.cop');
+    if (navigator.share) { nat.hidden = false; nat.addEventListener('click', () => navigator.share({title, url}).catch(() => {})); }
+    cop.addEventListener('click', () => {
+      const ok = () => { cop.textContent = 'Enlace copiado'; setTimeout(() => cop.textContent = 'Copiar enlace', 2000); };
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(ok, () => prompt('Copia el enlace:', url));
+      else prompt('Copia el enlace:', url);
+    });
+  }
+}
+</script>
 </body>
 </html>

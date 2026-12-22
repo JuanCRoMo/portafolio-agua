@@ -10,6 +10,10 @@
 <meta property="og:type" content="article">
 <meta property="og:title" content="Sin acueducto y sin dato · El punto ciego del agua rural">
 <meta property="og:description" content="En cerca de 250 municipios coinciden dos carencias: menos de la mitad de la zona rural tiene acueducto y no hay dato de la calidad de su agua.">
+<meta property="og:url" content="https://juancromo.github.io/portafolio-agua/entrega-3-sin-acueducto-y-sin-dato.html">
+<meta property="og:image" content="https://juancromo.github.io/portafolio-agua/figuras/olvido-doble.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://juancromo.github.io/portafolio-agua/entrega-3-sin-acueducto-y-sin-dato.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -33,10 +37,25 @@
 <p>Este resultado tiene una explicación posible en la norma. El control de la calidad del agua le corresponde al prestador del servicio. Donde no hay acueducto no hay prestador que tome y reporte muestras, y la vigilancia queda solo en manos de la autoridad sanitaria. Es una hipótesis que los datos sugieren, no algo que demuestren.</p>
 <p>Hay que leer estas cifras con cuidado. Hablan de personas que viven en esos municipios, no de personas sin agua: un municipio con 40 % de cobertura rural tiene veredas con acueducto y veredas sin él. Además, que las dos carencias aparezcan juntas no prueba que una cause la otra. Y 110 municipios no tienen cobertura rural en el reporte de 2025, así que quedan fuera de ese cálculo.</p>
 <p>Para quien prioriza inversión, los 146 municipios en los que coinciden las dos fuentes son un buen punto de partida. Allí, una visita de vigilancia o una campaña de análisis en el sitio aportaría información donde hoy no existe, en lugares que además tienen poca infraestructura.</p>
+<div class="share ui" data-url="https://juancromo.github.io/portafolio-agua/entrega-3-sin-acueducto-y-sin-dato.html" data-title="Sin acueducto y sin dato · El punto ciego del agua rural"><span>Compartir este texto</span><button type="button" class="sh nat" hidden>Compartir…</button><a class="sh" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2Fentrega-3-sin-acueducto-y-sin-dato.html" target="_blank" rel="noopener">LinkedIn</a><a class="sh" href="https://wa.me/?text=Sin%20acueducto%20y%20sin%20dato%20%C2%B7%20El%20punto%20ciego%20del%20agua%20rural%20https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2Fentrega-3-sin-acueducto-y-sin-dato.html" target="_blank" rel="noopener">WhatsApp</a><a class="sh" href="https://twitter.com/intent/tweet?text=Sin%20acueducto%20y%20sin%20dato%20%C2%B7%20El%20punto%20ciego%20del%20agua%20rural&amp;url=https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2Fentrega-3-sin-acueducto-y-sin-dato.html" target="_blank" rel="noopener">X</a><button type="button" class="sh cop">Copiar enlace</button></div>
 <section class="fuentes"><h2>Fuentes</h2><p>Ministerio de Vivienda, Anexo 9 del Informe Nacional de Monitoreo SGP-APSB, vigencia 2025 (cobertura censo 2018 y REC 2025, nivel de riesgo rural); DANE, proyecciones de población 2025. Cálculos propios.</p>
 <p class="meta">Esta entrega amplía un punto del artículo principal, <a href="articulo.html">El punto ciego del agua rural en Colombia</a>.</p></section>
 <nav class="pager"><a href="entrega-2-la-misma-norma-otro-mapa.html">← 2. La misma norma, otro mapa</a><a href="entrega-4-un-municipio-tres-coberturas.html">4. Un municipio, tres coberturas →</a></nav>
 </article></main>
 <footer class="band"><div class="wrap"><p>El punto ciego del agua rural · Juan Camilo Rodriguez Moreno, estudiante de Ingeniería Biológica de la Universidad Nacional de Colombia, sede Medellín. Diciembre de 2026.</p><p>Cálculos propios con datos abiertos del Ministerio de Vivienda, el DANE y el INS. Código y datos: <a href="https://github.com/JuanCRoMo/portafolio-agua">github.com/JuanCRoMo/portafolio-agua</a>. Textos bajo licencia CC BY 4.0: se pueden reproducir citando la fuente.</p></div></footer>
+<script>
+{
+  for (const b of document.querySelectorAll('.share')) {
+    const url = b.dataset.url, title = b.dataset.title;
+    const nat = b.querySelector('.nat'), cop = b.querySelector('.cop');
+    if (navigator.share) { nat.hidden = false; nat.addEventListener('click', () => navigator.share({title, url}).catch(() => {})); }
+    cop.addEventListener('click', () => {
+      const ok = () => { cop.textContent = 'Enlace copiado'; setTimeout(() => cop.textContent = 'Copiar enlace', 2000); };
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(ok, () => prompt('Copia el enlace:', url));
+      else prompt('Copia el enlace:', url);
+    });
+  }
+}
+</script>
 </body>
 </html>

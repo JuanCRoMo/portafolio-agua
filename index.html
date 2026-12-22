@@ -10,6 +10,10 @@
 <meta property="og:type" content="article">
 <meta property="og:title" content="El punto ciego del agua rural">
 <meta property="og:description" content="En 2025, 460 municipios no tuvieron un dato publicado que diga si su agua rural es apta para consumo humano.">
+<meta property="og:url" content="https://juancromo.github.io/portafolio-agua/">
+<meta property="og:image" content="https://juancromo.github.io/portafolio-agua/figuras/pueblo-y-campo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://juancromo.github.io/portafolio-agua/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -23,6 +27,7 @@
 <h1>El punto ciego del agua rural</h1>
 <p class="lead">En 2025, 460 municipios no tuvieron un dato publicado que diga si su agua rural es apta para consumo humano. Un artículo y siete entregas cortas sobre lo que se sabe, y lo que no, del agua que llega al campo colombiano.</p>
 <p><a class="btn ui" href="articulo.html">Leer el artículo</a></p>
+<div class="share ui" data-url="https://juancromo.github.io/portafolio-agua/" data-title="El punto ciego del agua rural"><span>Compartir la serie</span><button type="button" class="sh nat" hidden>Compartir…</button><a class="sh" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2F" target="_blank" rel="noopener">LinkedIn</a><a class="sh" href="https://wa.me/?text=El%20punto%20ciego%20del%20agua%20rural%20https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2F" target="_blank" rel="noopener">WhatsApp</a><a class="sh" href="https://twitter.com/intent/tweet?text=El%20punto%20ciego%20del%20agua%20rural&amp;url=https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2F" target="_blank" rel="noopener">X</a><button type="button" class="sh cop">Copiar enlace</button></div>
 <p class="meta autor-mini"><img src="figuras/juan-camilo.jpg" alt="">Juan Camilo Rodriguez Moreno · Diciembre de 2026</p>
 </div>
 <figure class="hfig"><a href="articulo.html"><img src="figuras/pueblo-y-campo.jpg" alt="Dos mapas de Colombia: en las cabeceras predomina el agua apta; en la zona rural predominan los municipios sin dato y con riesgo alto."></a>
@@ -55,9 +60,23 @@
 <p>Uní tres bases públicas: el IRCA y la cobertura de acueducto por municipio del Ministerio de Vivienda (Anexo 9 del informe de monitoreo SGP-APSB, vigencia 2025), las proyecciones de población del DANE para 2025 y los 19 años de registros del Instituto Nacional de Salud en datos abiertos. Validé los conteos de 2025 contra las tablas del informe oficial. No imputé ni estimé ningún dato: lo que falta quedó vacío.</p><p>Todo el análisis está en cuadernos de Python (pandas y geopandas) con cada paso explicado: <a href="https://github.com/JuanCRoMo/portafolio-agua">github.com/JuanCRoMo/portafolio-agua</a>.</p></div>
 <div class="autor"><img src="figuras/juan-camilo.jpg" alt="Juan Camilo Rodriguez Moreno">
 <div><h2>Autor</h2>
-<p>Juan Camilo Rodriguez Moreno. Estudiante de Ingeniería Biológica de la Universidad Nacional de Colombia, sede Medellín, con certificado de analista de datos. Le interesan la calidad del agua, el tratamiento de aguas y la biorremediación.</p>
+<p>Juan Camilo Rodriguez Moreno. Estudiante de Ingeniería Biológica de la Universidad Nacional de Colombia, sede Medellín, con certificado de <strong>Analista de Datos</strong>. Le interesan la calidad del agua, el tratamiento de aguas y la biorremediación.</p>
 <p class="ui links"><a href="https://github.com/JuanCRoMo">GitHub</a></p></div></div>
 </div></section>
 <footer class="band"><div class="wrap"><p>El punto ciego del agua rural · Juan Camilo Rodriguez Moreno, estudiante de Ingeniería Biológica de la Universidad Nacional de Colombia, sede Medellín. Diciembre de 2026.</p><p>Cálculos propios con datos abiertos del Ministerio de Vivienda, el DANE y el INS. Código y datos: <a href="https://github.com/JuanCRoMo/portafolio-agua">github.com/JuanCRoMo/portafolio-agua</a>. Textos bajo licencia CC BY 4.0: se pueden reproducir citando la fuente.</p></div></footer>
+<script>
+{
+  for (const b of document.querySelectorAll('.share')) {
+    const url = b.dataset.url, title = b.dataset.title;
+    const nat = b.querySelector('.nat'), cop = b.querySelector('.cop');
+    if (navigator.share) { nat.hidden = false; nat.addEventListener('click', () => navigator.share({title, url}).catch(() => {})); }
+    cop.addEventListener('click', () => {
+      const ok = () => { cop.textContent = 'Enlace copiado'; setTimeout(() => cop.textContent = 'Copiar enlace', 2000); };
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(ok, () => prompt('Copia el enlace:', url));
+      else prompt('Copia el enlace:', url);
+    });
+  }
+}
+</script>
 </body>
 </html>

@@ -10,6 +10,10 @@
 <meta property="og:type" content="article">
 <meta property="og:title" content="211 municipios que no cuadran · El punto ciego del agua rural">
 <meta property="og:description" content="En 2025, el Ministerio de Vivienda reporta dato de agua rural en 643 municipios y el Instituto Nacional de Salud en 432.">
+<meta property="og:url" content="https://juancromo.github.io/portafolio-agua/entrega-5-211-municipios-que-no-cuadran.html">
+<meta property="og:image" content="https://juancromo.github.io/portafolio-agua/figuras/municipios-sin-dato-ins.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://juancromo.github.io/portafolio-agua/entrega-5-211-municipios-que-no-cuadran.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -35,10 +39,25 @@
 <li><strong>La depuración.</strong> El Ministerio y la Superintendencia de Servicios Públicos depuran la base antes de publicarla, y las fechas de corte pueden no coincidir con las del INS.</li>
 </ul>
 <p>Para quien usa estos datos, la consecuencia práctica es clara: no se deben mezclar las dos fuentes en una misma cifra, y cualquier ranking de municipios debe decir de cuál sale. Para las entidades, la pregunta es directa y tiene respuesta en sus propias bases: por qué 211 municipios tienen dato en una y no en la otra.</p>
+<div class="share ui" data-url="https://juancromo.github.io/portafolio-agua/entrega-5-211-municipios-que-no-cuadran.html" data-title="211 municipios que no cuadran · El punto ciego del agua rural"><span>Compartir este texto</span><button type="button" class="sh nat" hidden>Compartir…</button><a class="sh" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2Fentrega-5-211-municipios-que-no-cuadran.html" target="_blank" rel="noopener">LinkedIn</a><a class="sh" href="https://wa.me/?text=211%20municipios%20que%20no%20cuadran%20%C2%B7%20El%20punto%20ciego%20del%20agua%20rural%20https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2Fentrega-5-211-municipios-que-no-cuadran.html" target="_blank" rel="noopener">WhatsApp</a><a class="sh" href="https://twitter.com/intent/tweet?text=211%20municipios%20que%20no%20cuadran%20%C2%B7%20El%20punto%20ciego%20del%20agua%20rural&amp;url=https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2Fentrega-5-211-municipios-que-no-cuadran.html" target="_blank" rel="noopener">X</a><button type="button" class="sh cop">Copiar enlace</button></div>
 <section class="fuentes"><h2>Fuentes</h2><p>INS, IRCA por municipio 2007-2025 (datos.gov.co, recurso nxt2-39c3); Ministerio de Vivienda, Anexo 9 del monitoreo SGP-APSB 2025 y fichas técnicas del informe (p. 92); INS, Informe Nacional de Calidad del Agua para Consumo Humano 2024, p. 38. Cálculos propios.</p>
 <p class="meta">Esta entrega amplía un punto del artículo principal, <a href="articulo.html">El punto ciego del agua rural en Colombia</a>.</p></section>
 <nav class="pager"><a href="entrega-4-un-municipio-tres-coberturas.html">← 4. Un municipio, tres coberturas</a><a href="entrega-6-como-limpie-los-datos.html">6. Cómo limpié los datos de 1.103 municipios →</a></nav>
 </article></main>
 <footer class="band"><div class="wrap"><p>El punto ciego del agua rural · Juan Camilo Rodriguez Moreno, estudiante de Ingeniería Biológica de la Universidad Nacional de Colombia, sede Medellín. Diciembre de 2026.</p><p>Cálculos propios con datos abiertos del Ministerio de Vivienda, el DANE y el INS. Código y datos: <a href="https://github.com/JuanCRoMo/portafolio-agua">github.com/JuanCRoMo/portafolio-agua</a>. Textos bajo licencia CC BY 4.0: se pueden reproducir citando la fuente.</p></div></footer>
+<script>
+{
+  for (const b of document.querySelectorAll('.share')) {
+    const url = b.dataset.url, title = b.dataset.title;
+    const nat = b.querySelector('.nat'), cop = b.querySelector('.cop');
+    if (navigator.share) { nat.hidden = false; nat.addEventListener('click', () => navigator.share({title, url}).catch(() => {})); }
+    cop.addEventListener('click', () => {
+      const ok = () => { cop.textContent = 'Enlace copiado'; setTimeout(() => cop.textContent = 'Copiar enlace', 2000); };
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(ok, () => prompt('Copia el enlace:', url));
+      else prompt('Copia el enlace:', url);
+    });
+  }
+}
+</script>
 </body>
 </html>

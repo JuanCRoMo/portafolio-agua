@@ -10,6 +10,10 @@
 <meta property="og:type" content="article">
 <meta property="og:title" content="Un municipio, tres coberturas · El punto ciego del agua rural">
 <meta property="og:description" content="La cobertura rural de acueducto de Uribia es 4 %, 95 % o 30 %, según la fuente que se consulte.">
+<meta property="og:url" content="https://juancromo.github.io/portafolio-agua/entrega-4-un-municipio-tres-coberturas.html">
+<meta property="og:image" content="https://juancromo.github.io/portafolio-agua/figuras/censo-y-rec.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://juancromo.github.io/portafolio-agua/entrega-4-un-municipio-tres-coberturas.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -34,10 +38,25 @@
 <p>Con el REC, además, 110 municipios no tienen cobertura rural: 65 aparecen como “No reportó” y 45 como “Sin información”. Esos municipios suman 1,31 millones de habitantes rurales que, con esa fuente, no se pueden clasificar.</p>
 <p>No sé por qué Uribia reportó 95 %. Puede ser un error de digitación, una definición distinta de cobertura o un dato desactualizado, y afirmar cualquiera de esas causas sin preguntarle a la alcaldía sería especular. Lo que sí se puede decir es que una política que reparta recursos con el REC vería a Uribia como un municipio casi resuelto, y una que use el censo, como uno de los más rezagados del país.</p>
 <p>Para un analista, la lección es sencilla: antes de comparar municipios, hay que comparar las fuentes.</p>
+<div class="share ui" data-url="https://juancromo.github.io/portafolio-agua/entrega-4-un-municipio-tres-coberturas.html" data-title="Un municipio, tres coberturas · El punto ciego del agua rural"><span>Compartir este texto</span><button type="button" class="sh nat" hidden>Compartir…</button><a class="sh" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2Fentrega-4-un-municipio-tres-coberturas.html" target="_blank" rel="noopener">LinkedIn</a><a class="sh" href="https://wa.me/?text=Un%20municipio%2C%20tres%20coberturas%20%C2%B7%20El%20punto%20ciego%20del%20agua%20rural%20https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2Fentrega-4-un-municipio-tres-coberturas.html" target="_blank" rel="noopener">WhatsApp</a><a class="sh" href="https://twitter.com/intent/tweet?text=Un%20municipio%2C%20tres%20coberturas%20%C2%B7%20El%20punto%20ciego%20del%20agua%20rural&amp;url=https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2Fentrega-4-un-municipio-tres-coberturas.html" target="_blank" rel="noopener">X</a><button type="button" class="sh cop">Copiar enlace</button></div>
 <section class="fuentes"><h2>Fuentes</h2><p>Ministerio de Vivienda, Anexo 9 del Informe Nacional de Monitoreo SGP-APSB 2025 (cobertura censo 2018 y REC 2024 y 2025); Superintendencia de Servicios Públicos, Informe nacional de coberturas 2024, p. 10; ESEPGUA, balance 2025 citado por prensa local (Guajira News). Cálculos propios.</p>
 <p class="meta">Esta entrega amplía un punto del artículo principal, <a href="articulo.html">El punto ciego del agua rural en Colombia</a>.</p></section>
 <nav class="pager"><a href="entrega-3-sin-acueducto-y-sin-dato.html">← 3. Sin acueducto y sin dato</a><a href="entrega-5-211-municipios-que-no-cuadran.html">5. 211 municipios que no cuadran →</a></nav>
 </article></main>
 <footer class="band"><div class="wrap"><p>El punto ciego del agua rural · Juan Camilo Rodriguez Moreno, estudiante de Ingeniería Biológica de la Universidad Nacional de Colombia, sede Medellín. Diciembre de 2026.</p><p>Cálculos propios con datos abiertos del Ministerio de Vivienda, el DANE y el INS. Código y datos: <a href="https://github.com/JuanCRoMo/portafolio-agua">github.com/JuanCRoMo/portafolio-agua</a>. Textos bajo licencia CC BY 4.0: se pueden reproducir citando la fuente.</p></div></footer>
+<script>
+{
+  for (const b of document.querySelectorAll('.share')) {
+    const url = b.dataset.url, title = b.dataset.title;
+    const nat = b.querySelector('.nat'), cop = b.querySelector('.cop');
+    if (navigator.share) { nat.hidden = false; nat.addEventListener('click', () => navigator.share({title, url}).catch(() => {})); }
+    cop.addEventListener('click', () => {
+      const ok = () => { cop.textContent = 'Enlace copiado'; setTimeout(() => cop.textContent = 'Copiar enlace', 2000); };
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(ok, () => prompt('Copia el enlace:', url));
+      else prompt('Copia el enlace:', url);
+    });
+  }
+}
+</script>
 </body>
 </html>

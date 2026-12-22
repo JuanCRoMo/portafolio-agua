@@ -10,6 +10,10 @@
 <meta property="og:type" content="article">
 <meta property="og:title" content="Diecinueve años sin un dato · El punto ciego del agua rural">
 <meta property="og:description" content="El Instituto Nacional de Salud no ha publicado un solo resultado de calidad del agua rural de 153 municipios desde 2007.">
+<meta property="og:url" content="https://juancromo.github.io/portafolio-agua/entrega-1-diecinueve-anios-sin-un-dato.html">
+<meta property="og:image" content="https://juancromo.github.io/portafolio-agua/figuras/historico-departamentos.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://juancromo.github.io/portafolio-agua/entrega-1-diecinueve-anios-sin-un-dato.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -37,10 +41,25 @@
 <p>La segunda: el Ministerio de Vivienda publica otra cifra. En 2025 reporta dato rural de 643 municipios, frente a 432 del INS, y 31 de los 153 municipios de esta lista sí tienen dato en su informe. Las dos fuentes no deben mezclarse en una misma cuenta.</p>
 <p>La tercera: “sin dato” puede significar que nadie tomó la muestra o que se tomó y no se reportó. La base no permite distinguir entre los dos casos.</p>
 <p>Con esas reservas, la serie del INS muestra que la vigilancia del agua rural no ha avanzado: en 2025 publicó resultados de 432 municipios, 229 menos que en 2011, y en 153 no ha publicado ninguno en 19 años.</p>
+<div class="share ui" data-url="https://juancromo.github.io/portafolio-agua/entrega-1-diecinueve-anios-sin-un-dato.html" data-title="Diecinueve años sin un dato · El punto ciego del agua rural"><span>Compartir este texto</span><button type="button" class="sh nat" hidden>Compartir…</button><a class="sh" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2Fentrega-1-diecinueve-anios-sin-un-dato.html" target="_blank" rel="noopener">LinkedIn</a><a class="sh" href="https://wa.me/?text=Diecinueve%20a%C3%B1os%20sin%20un%20dato%20%C2%B7%20El%20punto%20ciego%20del%20agua%20rural%20https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2Fentrega-1-diecinueve-anios-sin-un-dato.html" target="_blank" rel="noopener">WhatsApp</a><a class="sh" href="https://twitter.com/intent/tweet?text=Diecinueve%20a%C3%B1os%20sin%20un%20dato%20%C2%B7%20El%20punto%20ciego%20del%20agua%20rural&amp;url=https%3A%2F%2Fjuancromo.github.io%2Fportafolio-agua%2Fentrega-1-diecinueve-anios-sin-un-dato.html" target="_blank" rel="noopener">X</a><button type="button" class="sh cop">Copiar enlace</button></div>
 <section class="fuentes"><h2>Fuentes</h2><p>INS, IRCA por municipio 2007-2025, datos abiertos (datos.gov.co, recurso nxt2-39c3); DANE, proyecciones de población municipal por área; Ministerio de Vivienda, Anexo 9 del monitoreo SGP-APSB 2025. Cálculos propios.</p>
 <p class="meta">Esta entrega amplía un punto del artículo principal, <a href="articulo.html">El punto ciego del agua rural en Colombia</a>.</p></section>
 <nav class="pager"><a href="articulo.html">← Artículo principal</a><a href="entrega-2-la-misma-norma-otro-mapa.html">2. La misma norma, otro mapa →</a></nav>
 </article></main>
 <footer class="band"><div class="wrap"><p>El punto ciego del agua rural · Juan Camilo Rodriguez Moreno, estudiante de Ingeniería Biológica de la Universidad Nacional de Colombia, sede Medellín. Diciembre de 2026.</p><p>Cálculos propios con datos abiertos del Ministerio de Vivienda, el DANE y el INS. Código y datos: <a href="https://github.com/JuanCRoMo/portafolio-agua">github.com/JuanCRoMo/portafolio-agua</a>. Textos bajo licencia CC BY 4.0: se pueden reproducir citando la fuente.</p></div></footer>
+<script>
+{
+  for (const b of document.querySelectorAll('.share')) {
+    const url = b.dataset.url, title = b.dataset.title;
+    const nat = b.querySelector('.nat'), cop = b.querySelector('.cop');
+    if (navigator.share) { nat.hidden = false; nat.addEventListener('click', () => navigator.share({title, url}).catch(() => {})); }
+    cop.addEventListener('click', () => {
+      const ok = () => { cop.textContent = 'Enlace copiado'; setTimeout(() => cop.textContent = 'Copiar enlace', 2000); };
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(ok, () => prompt('Copia el enlace:', url));
+      else prompt('Copia el enlace:', url);
+    });
+  }
+}
+</script>
 </body>
 </html>
