@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo limpié los datos de 1.103 municipios · El punto ciego del agua rural</title>
+<meta name="claude:search" content="Serie de divulgación con datos abiertos sobre la calidad del agua rural en Colombia y los municipios sin dato publicado. Se lee como un artículo de revista con mapas, gráficas y fuentes. Periodismo de datos, análisis de datos ambientales.">
+<meta name="description" content="Antes de cualquier gráfica hubo que unir dos bases oficiales, convertir textos en vacíos y comprobar cada conteo contra el informe original.">
+<meta name="author" content="Juan Camilo Rodriguez Moreno">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cómo limpié los datos de 1.103 municipios · El punto ciego del agua rural">
+<meta property="og:description" content="Antes de cualquier gráfica hubo que unir dos bases oficiales, convertir textos en vacíos y comprobar cada conteo contra el informe original.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<nav class="top"><a href="index.html">El punto ciego del agua rural</a><span><a href="articulo.html">Artículo</a> &nbsp;·&nbsp; <a href="index.html#serie">Entregas</a> &nbsp;·&nbsp; <a href="index.html#proyecto">El proyecto</a></span></nav>
+<header class="band hero-art"><div class="text">
+<p class="kicker">El punto ciego del agua rural · Entrega 6 de 7</p>
+<h1>Cómo limpié los datos de 1.103 municipios</h1>
+<p class="lead">Antes de cualquier gráfica hubo que unir dos bases oficiales, convertir textos en vacíos y comprobar cada conteo contra el informe original.</p>
+<p class="meta">Juan Camilo Rodriguez Moreno · Diciembre de 2026 · 2 min de lectura</p>
+</div></header>
+<main class="band"><article class="text">
+<p>Para analizar el agua rural de Colombia partí de dos archivos públicos de Excel. El primero es el Anexo 9 del Informe Nacional de Monitoreo del Sistema General de Participaciones en agua potable y saneamiento básico (SGP-APSB) de 2025, del Ministerio de Vivienda: una fila por municipio y 65 columnas. El segundo son las proyecciones de población municipal por área del DANE, con 84.225 filas que cubren de 2018 a 2042. Todo el trabajo lo hice en Python, con pandas, en cuadernos de Google Colab que están en el <a href="https://github.com/JuanCRoMo/portafolio-agua">repositorio del proyecto</a>.</p>
+<p><strong>Elegir.</strong> Del Anexo 9 tomé solo las columnas necesarias: código DANE, departamento, municipio, categoría, cobertura de acueducto urbana y rural según el censo de 2018 y según el reporte de las alcaldías de 2025, IRCA y nivel de riesgo urbano y rural, y horas de servicio. Quité las diez filas de título y encabezado. Quedaron 1.103 municipios.</p>
+<p><strong>Convertir sin inventar.</strong> Varias columnas numéricas traían texto mezclado con números, como “No reportó” o “Sin información”. Los convertí en vacíos, nunca en ceros, porque un cero diría que no hay acueducto y un vacío dice que no se sabe. Así quedaron 460 vacíos en el IRCA rural, 110 en la cobertura rural de 2025 y 296 en las horas de servicio. No imputé, estimé ni borré ningún dato.</p>
+<p><strong>Limpiar nombres.</strong> Corregí “Quindio” por “Quindío” y quité espacios sobrantes en los nombres de departamento. Parece poco, pero un nombre mal escrito separa un departamento en dos al agrupar.</p>
+<p><strong>Unir.</strong> De la base del DANE filtré el año 2025 y pasé de tres filas por territorio (total, cabecera y rural) a una sola. Uní las dos tablas por el código DANE de cinco dígitos. Los 1.103 municipios encontraron su población. Quedaron por fuera 20 territorios del DANE con 64.642 habitantes, que el Ministerio no incluye: 19 áreas no municipalizadas de Amazonas, Guainía y Vaupés, y Nuevo Belén de Bajirá, en Chocó.</p>
+<p><strong>Verificar.</strong> Recalculé los 12 conteos de municipios por nivel de riesgo, urbano y rural, y coincidieron con las tablas 18 y 19 del informe del Ministerio. Además, la tabla que reconstruí en mi cuaderno a partir de los Excel originales coincidió con una versión hecha de forma independiente.</p>
+<p><strong>Anotar lo que no cuadra.</strong> La limpieza también dejó hallazgos. Palmira tiene un IRCA urbano negativo (−0,000291), algo imposible en una escala de 0 a 100; lo dejé tal como viene y lo anoté. Y el informe del Ministerio reporta que el 28,6 % de la población rural vive en municipios sin dato de calidad, mientras que con la población del DANE el cálculo da 40,6 %. El informe no explica qué base de población usó.</p>
+<p>El resultado es una tabla de 1.103 filas y 15 columnas, documentada línea por línea, sobre la que se construyeron todas las figuras. Es la parte menos visible de un análisis de datos, y de ella depende que las conclusiones se puedan revisar.</p>
+<section class="fuentes"><h2>Fuentes</h2><p>Ministerio de Vivienda, Anexos del Informe Nacional de Monitoreo SGP-APSB, vigencia 2025; DANE, proyecciones de población municipal por área 2018-2042 (actualizadas el 30 de julio de 2025).</p>
+<p class="meta">Esta entrega amplía un punto del artículo principal, <a href="articulo.html">El punto ciego del agua rural en Colombia</a>.</p></section>
+<nav class="pager"><a href="entrega-5-211-municipios-que-no-cuadran.html">← 5. 211 municipios que no cuadran</a><a href="entrega-7-agua-y-muertes-por-diarrea.html">7. Agua y muertes por diarrea →</a></nav>
+</article></main>
+<footer class="band"><div class="wrap"><p>El punto ciego del agua rural · Juan Camilo Rodriguez Moreno, estudiante de Ingeniería Biológica de la Universidad Nacional de Colombia, sede Medellín. Diciembre de 2026.</p><p>Cálculos propios con datos abiertos del Ministerio de Vivienda, el DANE y el INS. Código y datos: <a href="https://github.com/JuanCRoMo/portafolio-agua">github.com/JuanCRoMo/portafolio-agua</a>. Textos bajo licencia CC BY 4.0: se pueden reproducir citando la fuente.</p></div></footer>
+</body>
+</html>
