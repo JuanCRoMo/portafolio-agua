@@ -69,8 +69,10 @@ footer a{color:#fff}
 article h2{font-size:24px}
 article p,article li{overflow-wrap:break-word}
 @media(max-width:820px){.hgrid,.pgrid,.feat{grid-template-columns:minmax(0,1fr)}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.feat img{max-height:240px}}
-.autor{display:grid;grid-template-columns:140px minmax(0,1fr);gap:24px;align-items:start}
-.autor img{width:140px;height:140px;border-radius:50%;object-fit:cover}
-.autor-mini{display:flex;align-items:center;gap:10px}
-.autor-mini img{width:40px;height:40px;border-radius:50%;object-fit:cover}
-@media(max-width:480px){.autor{grid-template-columns:minmax(0,1fr)}.autor img{width:120px;height:120px}}
+.autor{display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px;align-items:start;background:var(--bg);border-radius:12px;padding:20px}
+.autor img{width:260px;height:320px;border-radius:10px;object-fit:cover;object-position:center 30%}
+.autor h2{margin-top:0}
+.autor-mini{display:flex;align-items:center;gap:12px}
+.autor-mini img{width:56px;height:56px;border-radius:50%;object-fit:cover}
+@media(min-width:821px){.pgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:820px){.autor{grid-template-columns:minmax(0,1fr)}.autor img{width:100%;max-width:340px;height:auto;aspect-ratio:4/5}}
